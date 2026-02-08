@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Pegar Promo - Grupo VIP WhatsApp</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(180deg, #000000, #14002b, #4b1b7c);
+    color: #ffffff;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.container {
+    max-width: 420px;
+    margin: auto;
+}
+
+h1 {
+    font-size: 22px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.vip {
+    margin: 25px 0;
+}
+
+.vip h2 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.vip p {
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+.logo {
+    margin: 30px 0;
+}
+
+.logo img {
+    width: 150px;
+    border-radius: 50%;
+}
+
+/* BOTÃO */
+.btn {
+    display: block;
+    padding: 18px;
+    border-radius: 12px;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    margin: 25px 0 10px 0;
+    background-color: #25D366;
+    color: #ffffff;
+    animation: pulse 1.8s infinite;
+}
+
+@keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+    70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+}
+
+/* TIMER */
+.timer-box {
+    margin-top: 8px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.timer {
+    color: #ffcc00;
+}
+
+/* SEGURANÇA */
+.safe-text {
+    margin-top: 10px;
+    font-size: 14px;
+    opacity: 0.85;
+}
+
+/* MENSAGEM */
+.notice {
+    margin-top: 25px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.disclaimer {
+    margin-top: 15px;
+    font-size: 13px;
+    opacity: 0.7;
+}
+
+footer {
+    margin-top: 45px;
+    font-size: 14px;
+    opacity: 0.6;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🎯 MELHORES PROMOÇÕES E CUPONS<br>DIRETO NO SEU WHATSAPP</h1>
+
+    <div class="vip">
+        <h2>🚨 GRUPO VIP 🚨</h2>
+        <p><strong>100% GRATUITO</strong></p>
+        <p>OFERTAS com 50% • 60% • 70% OFF 🤝</p>
+    </div>
+
+    <!-- LOGO -->
+    <div class="logo">
+	<img src="logo.png" alt="Logo">
+        </div>
+
+    <!-- BOTÃO -->
+    <a href="https://chat.whatsapp.com/HDxwq6rlwe6KwxCxPgkaFb" class="btn" target="_blank">
+        📲 QUERO PARTICIPAR
+    </a>
+
+    <!-- TIMER -->
+    <div class="timer-box">
+        ⏳ Acesso reservado por <span class="timer" id="countdown">03:00</span>
+    </div>
+
+    <!-- TEXTO DE SEGURANÇA -->
+    <div class="safe-text">
+        ✔️ Sem spam • ✔️ Conteúdo gratuito • ✔️ Saia quando quiser
+    </div>
+
+    <!-- MENSAGEM -->
+    <div class="notice">
+        🚀 Novo grupo em abertura<br>
+        ⚠️ Entradas liberadas por tempo limitado
+    </div>
+
+    <div class="disclaimer">
+        Ao entrar no grupo, você concorda em receber mensagens promocionais.<br>
+        Você pode sair a qualquer momento.
+    </div>
+
+    <footer>
+        Direitos Reservados
+    </footer>
+
+</div>
+
+<script>
+let time = 180;
+
+setInterval(() => {
+    const countdown = document.getElementById("countdown");
+
+    let minutes = Math.floor(time / 60);
+    let seconds = time % 60;
+
+    countdown.textContent =
+        `${minutes < 10 ? "0" : ""}${minutes}:${seconds < 10 ? "0" : ""}${seconds}`;
+
+    time--;
+
+    if (time < 0) {
+        time = 180;
+    }
+}, 1000);
+</script>
+
+</body>
+</html>
